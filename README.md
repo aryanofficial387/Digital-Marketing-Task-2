@@ -30,3 +30,4 @@ Additionally, the strategy incorporates a content marketing funnel that maps con
 Overall, this Content Marketing Strategy for CarsFusion demonstrates a structured, goal-oriented, and practical approach to content planning. It reflects a strong understanding of digital marketing fundamentals, audience behavior, and strategic content developmen.
 
 ## OUTPUT
+[Internship Task 2.docx](https://github.com/user-attachments/files/24352999/Internship.Task.2.docx)
